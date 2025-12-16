@@ -1,0 +1,5 @@
+- Sloth
+- Pretending the thing is a human
+- Selling as to create a bubble
+- Marc Barnes' critique: the end of conversation
+- Replacing the value of human work

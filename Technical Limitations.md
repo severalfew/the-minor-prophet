@@ -1,0 +1,5 @@
+- The mainstreaming of everything
+- Generativity as combinatorial action on tokens
+- Gödel shows us that the system will be inconsistent
+- An impossibility theorem for 
+- Interpretability
